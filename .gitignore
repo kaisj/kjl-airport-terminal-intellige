@@ -1,0 +1,17 @@
+node_modules/
+build/
+dist/
+release/
+coverage/
+.kjl-data/
+.aistudio/
+.idea/
+.DS_Store
+*.log
+.env*
+!.env.example
+firebase-applet-config.json
+firebase-applet-config*.json
+*.pem
+*.key
+autocad-bridge/
